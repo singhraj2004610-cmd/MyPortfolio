@@ -37,7 +37,6 @@
 html {
 
   scroll-behavior: smooth;
-  scroll-restoration: manual;
 
 }
 
@@ -255,32 +254,31 @@ a {
 
 
 
-.about-section,
-
 .home {
-
-  position: relative;
-
-  z-index: 1;
-
-  width: min(calc(100% - 64px), var(--content-width));
-
-  min-height: calc(100vh - var(--header-height));
-
-  margin: 0 auto;
-
-  padding: 54px 0 42px;
-
-  display: grid;
-
-  grid-template-columns: minmax(0, 1.12fr) minmax(360px, 0.88fr);
-
-  align-items: center;
-
-  gap: clamp(20px, 4vw, 70px);
-
+    position: relative;
+    z-index: 1;
+    width: min(calc(100% - 64px), var(--content-width));
+    min-height: calc(100vh - var(--header-height));
+    margin: 0 auto;
+    padding: 54px 0 42px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(360px, 0.88fr);
+    align-items: center;
+    gap: clamp(20px, 4vw, 70px);
 }
 
+.about-section {
+    position: relative;
+    z-index: 1;
+    width: min(calc(100% - 64px), var(--content-width));
+    min-height: calc(100vh - var(--header-height));
+    margin: 0 auto;
+    padding: 70px 0;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: clamp(25px, 4vw, 60px);
+}
 
 
 .hero-copy {
@@ -861,6 +859,8 @@ h1 .name {
 
 
 
+
+
 @media (max-width: 980px) {
 
   .header-inner,
@@ -908,17 +908,22 @@ h1 .name {
 }
 
 .SDportrait {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto 20px;
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-bottom: 20px;
-    border-radius: 5%;
     overflow: hidden;
+    border-radius: 5%;
 }
 
 .SDportrait img {
-    width: 700px;
-    height: 500px;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 7 / 5;
     object-fit: cover;
     border-radius: 5%;
 }
@@ -1353,10 +1358,10 @@ html {
 /* Section content ----------------------------*/
 
 .section-body {
-  width: 80%;
-  max-width: 1300px;
-  box-sizing: border-box;
-  margin-inline: auto;
+    width: 100%;
+    max-width: 1300px;
+    box-sizing: border-box;
+    margin-inline: auto;
 }
 
 
@@ -2046,4 +2051,138 @@ border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 .view:hover {
   color: rgb(124, 215, 240);
   text-decoration: underline;
+}
+
+
+/* ABOUT SECTION RESPONSIVE DESIGN */
+
+/* Tablets */
+@media (max-width: 900px) {
+
+    .about-section {
+        width: 100%;
+        padding: 60px 5%;
+    }
+
+    .about-section .section-body {
+        width: 100%;
+    }
+
+    .SDportrait {
+        max-width: 600px;
+    }
+
+    .aboutgrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+}
+
+/* Mobile devices */
+@media (max-width: 600px) {
+
+    .about-section {
+        width: 100%;
+        padding: 45px 18px;
+    }
+
+    .about-section .section-heading {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .about-section .section-body {
+        width: 100%;
+    }
+
+    .SDportrait {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .SDportrait img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 7 / 5;
+    }
+
+    .aboutgrid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin: 25px 0;
+    }
+
+    .abtsocial-card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .abtsocial-card p {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .about-section .section-body h3 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .about-section .section-body p {
+        font-size: 14px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+}
+
+/* Very small mobile devices */
+@media (max-width: 380px) {
+
+    .about-section {
+        padding: 40px 14px;
+    }
+
+    .abtsocial-card {
+        grid-template-columns: 42px minmax(0, 1fr);
+        column-gap: 10px;
+        padding: 10px;
+    }
+
+    .abtsocial-card .social-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: calc(100% - 32px);
+        gap: 20px;
+        padding: 35px 0;
+    }
+
+    .SDportrait {
+        width: 100%;
+        margin: 0;
+    }
+
+    .SDportrait img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 7 / 5;
+        object-fit: cover;
+    }
+
+    .about-section .section-body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        text-align: left;
+    }
 }
