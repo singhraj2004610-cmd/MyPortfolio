@@ -5,9 +5,70 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#030915" />
-  <meta name="description" content="Rajababu Patel — ASP.NET Core and Next.js Developer" />
-  <title>Rajababu Patel | Full-Stack Developer</title>
+  <meta name="color-scheme" content="dark" />
+  <meta name="author" content="Rajababu Patel" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <title>Rajababu Patel | Full Stack Developer Portfolio</title>
+  <meta name="description"
+    content="Rajababu Patel (Rajababu) is a Full Stack Developer in Birgunj, Nepal, building web applications with ASP.NET Core, React, TypeScript, and SQL Server." />
+  <meta name="keywords"
+    content="Rajababau Patel, Rajababu Patel, Rajababu, Rajababu portfolio, Full Stack Developer, Developer, ASP.NET Core Developer, React Developer, Software Developer, Birgunj Nepal" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rajababu Patel Portfolio" />
+  <meta property="og:locale" content="en_NP" />
+  <meta property="og:title" content="Rajababu Patel | Full Stack Developer" />
+  <meta property="og:description"
+    content="Explore Rajababu Patel’s full-stack development work with ASP.NET Core, React, TypeScript, and SQL Server." />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Rajababu Patel | Full Stack Developer" />
+  <meta name="twitter:description"
+    content="Full Stack Developer in Birgunj, Nepal, building web applications with ASP.NET Core and React." />
+
+  <!-- Helps establish the font connections used by the stylesheet. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
   <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Rajababu Patel",
+        "alternateName": "Rajababu",
+        "jobTitle": "Full Stack Software Developer",
+        "description": "Full Stack Developer in Birgunj, Nepal, working with ASP.NET Core, React, TypeScript, SQL Server, and MongoDB.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Birgunj",
+          "addressCountry": "NP"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "DIT University"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Dynamic Technosoft Pvt. Ltd."
+        },
+        "knowsAbout": [
+          "Full Stack Development",
+          "ASP.NET Core",
+          "React",
+          "TypeScript",
+          "SQL Server",
+          "MongoDB",
+          "REST APIs"
+        ],
+        "sameAs": [
+          "https://github.com/singhraj2004610-cmd",
+          "https://www.linkedin.com/in/rajababupatel/"
+        ]
+      }
+    </script>
 </head>
 
 <body id="home">
@@ -16,7 +77,9 @@
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#home" aria-label="Rajababu Patel home">Rajababu<span>.</span></a>
+      <a class="brand" href="#home" aria-label="Rajababu Patel home">
+        Rajababu<span>.</span>
+      </a>
 
       <nav class="primary-nav" aria-label="Main navigation">
         <a class="active" href="#home">Home</a>
@@ -30,6 +93,7 @@
   </header>
 
   <main>
+    <!-- HOME SECTION -->
     <section class="home" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">Welcome</p>
@@ -39,15 +103,10 @@
           <span class="name">Rajababu Patel</span>
         </h1>
 
-        <!-- <p class="role">
-          ASP.NET Core &amp; React.js Developer
-          <span class="caret" aria-hidden="true"></span>
-        </p> -->
-
-        <p class="typewriter-line"><span id="typewriter"></span><span class="cursor">|</span>
+        <p class="typewriter-line">
+          <span id="typewriter" aria-live="off">Full-Stack Software Developer</span>
+          <span class="cursor" aria-hidden="true">|</span>
         </p>
-
-
 
         <p class="summary">
           I build modern, scalable web applications with clean architecture,
@@ -61,6 +120,7 @@
               <path d="M5 12h13M13 6l6 6-6 6" />
             </svg>
           </a>
+
           <a class="button button-secondary" href="#contact">Contact Me</a>
         </div>
 
@@ -73,6 +133,7 @@
               </svg>
             </a>
           </li>
+
           <li>
             <a href="https://www.linkedin.com/in/rajababupatel/" aria-label="LinkedIn profile">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -81,6 +142,7 @@
               </svg>
             </a>
           </li>
+
           <li>
             <a href="mailto:singhraj2004610@example.com" aria-label="Email Rajababu">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -94,7 +156,8 @@
 
       <div class="portrait-column">
         <div class="portrait-glow" aria-hidden="true"></div>
-        <img class="portrait" src="assets/image.png" alt="Rajababu Patel wearing a navy blazer and white shirt" />
+        <img class="portrait" src="assets/image.png" alt="Rajababu Patel wearing a navy blazer and white shirt"
+          loading="eager" fetchpriority="high" decoding="async" />
       </div>
     </section>
 
@@ -102,15 +165,18 @@
     <section class="about-section" id="about">
       <div>
         <p class="eyebrow1">GET TO KNOW ME</p>
+
         <div class="SDportrait">
-          <img class="portrait" src="assets/SD.png" alt="Rajababu Patel wearing a navy blazer and white shirt" />
+          <img class="portrait" src="assets/SD.png" alt="Rajababu Patel wearing a navy blazer and white shirt"
+            loading="lazy" decoding="async" />
         </div>
       </div>
+
       <div>
         <div class="section-heading">
-          <!-- <p class="eyebrow">GET TO KNOW ME</p> -->
           <h2>About <span>Me</span></h2>
         </div>
+
         <div class="section-body">
           <h3>Passionate About Technology. Driven by Innovation.</h3>
 
@@ -121,19 +187,20 @@
             meaningful digital experiences. I believe in continuous learning,
             logical thinking, and building solutions that deliver real value.
           </p>
+
           <p>
-            I hold a Bachelor of Technology in Computer Science and Engineering with a specialization in Data Science
-            and Analytics from DIT University, Dehradun, India. and Also Worked in React, TypeScript,
-            React.js, Tailwind CSS, ASP.NET Core (Clean Architecture / CQRS),
-            SQL, and MongoDB. I focus on building clean, modular
-            architectures, GIS and analytics dashboards, RBAC workflows, and
-            high-performance user experiences.
+            I hold a Bachelor of Technology in Computer Science and Engineering
+            with a specialization in Data Science and Analytics from DIT
+            University, Dehradun, India. I have also worked with React,
+            TypeScript, Tailwind CSS, ASP.NET Core (Clean Architecture / CQRS),
+            SQL, and MongoDB. I focus on building clean, modular architectures,
+            GIS and analytics dashboards, RBAC workflows, and high-performance
+            user experiences.
           </p>
 
           <div class="aboutgrid">
             <div class="abtsocial-card">
               <div class="social-icon">
-                <!-- Your existing GitHub SVG -->
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path
                     d="M20 7h-5V4c0-1.1-.9-2-2-2h-2c-1.1 0-2 .9-2 2v3H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zM9 12c.83 0 1.5.67 1.5 1.5S9.83 15 9 15s-1.5-.67-1.5-1.5S8.17 12 9 12zm3 6H6v-.75c0-1 2-1.5 3-1.5s3 .5 3 1.5V18zm1-9h-2V4h2v5zm5 7.5h-4V15h4v1.5zm0-3h-4V12h4v1.5z" />
@@ -145,7 +212,6 @@
 
             <div class="abtsocial-card">
               <div class="social-icon">
-                <!-- Your existing GitHub SVG -->
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path
                     d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z" />
@@ -153,13 +219,14 @@
               </div>
               <h4>COMPANY</h4>
               <p>
-                <a class="view" href="https://www.dynamic.net.np" target="_blank" rel="noopener noreferrer">Dynamic Technosoft</a>
+                <a class="view" href="https://www.dynamic.net.np" target="_blank" rel="noopener noreferrer">
+                  Dynamic Technosoft
+                </a>
               </p>
             </div>
 
             <div class="abtsocial-card">
               <div class="social-icon">
-                <!-- Your existing GitHub SVG -->
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path
                     d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z" />
@@ -171,7 +238,6 @@
 
             <div class="abtsocial-card">
               <div class="social-icon">
-                <!-- Your existing GitHub SVG -->
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path
                     d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z" />
@@ -186,7 +252,6 @@
     </section>
 
     <!-- SKILLS SECTION -->
-
     <section class="content-section" id="skills">
       <div class="section-heading">
         <p class="eyebrow">MY EXPERTISE</p>
@@ -195,38 +260,64 @@
 
       <div class="section-body">
         <p>
-          Technologies and tools I use to develop modern applications
-          and solve technical problems.
+          Technologies and tools I use to develop modern applications and solve
+          technical problems.
         </p>
 
         <div class="skill-card">
-
-          <!-- FRONTEND -->
           <div class="skill-item">
             <h3>Frontend</h3>
-            <p>Building responsive and animated user interfaces with modern JavaScript and TypeScript frameworks.</p>
+            <p>
+              Building responsive and animated user interfaces with modern
+              JavaScript and TypeScript frameworks.
+            </p>
 
             <div class="skill-list">
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="">React</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="">Tailwind
-                CSS</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/angular/DD0031" alt="">Angular</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="">JavaScript</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="">HTML5</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/css/1572B6" alt="">CSS3</span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/react/61DAFB" alt="" loading="lazy" decoding="async" />
+                React
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" loading="lazy" decoding="async" />
+                Tailwind CSS
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/angular/DD0031" alt="" loading="lazy" decoding="async" />
+                Angular
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy" decoding="async" />
+                JavaScript
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/html5/E34F26" alt="" loading="lazy" decoding="async" />
+                HTML5
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/css/1572B6" alt="" loading="lazy" decoding="async" />
+                CSS3
+              </span>
             </div>
 
             <p class="skill-description">Modern UI Development</p>
           </div>
 
-          <!-- BACKEND -->
           <div class="skill-item">
             <h3>Backend</h3>
-            <p>Designing and implementing backend systems with ASP.NET Core, Node.js, and RESTful APIs.</p>
+            <p>
+              Designing and implementing backend systems with ASP.NET Core,
+              Node.js, and RESTful APIs.
+            </p>
 
             <div class="skill-list">
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/dotnet/512BD4" alt="">ASP.NET Core</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/nodedotjs/339933" alt="">Node.js</span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/dotnet/512BD4" alt="" loading="lazy" decoding="async" />
+                ASP.NET Core
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/nodedotjs/339933" alt="" loading="lazy" decoding="async" />
+                Node.js
+              </span>
 
               <span class="skill-chip">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -237,77 +328,121 @@
                 RESTful APIs
               </span>
 
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="">MySQL</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="">MongoDB</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="">SQL
-                Server</span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" loading="lazy" decoding="async" />
+                MySQL
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/mongodb/47A248" alt="" loading="lazy" decoding="async" />
+                MongoDB
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" alt="" loading="lazy"
+                  decoding="async" />
+                SQL Server
+              </span>
             </div>
 
-            <p class="skill-description">API & Database Development</p>
+            <p class="skill-description">API &amp; Database Development</p>
           </div>
 
-          <!-- TOOLS -->
           <div class="skill-item">
             <h3>Tools</h3>
-            <p>Utilizing version control systems, development environments, and productivity tools.</p>
+            <p>
+              Utilizing version control systems, development environments, and
+              productivity tools.
+            </p>
 
             <div class="skill-list">
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/git/F05032" alt="">Git</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="">GitHub</span>
-              <span class="skill-chip"><img
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/visualstudiocode.svg" alt="VS Code">VS
-                Code</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/postman/FF6C37" alt="">Postman</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="">Docker</span>
-              <span class="skill-chip"><img src="https://cdn.simpleicons.org/figma/F24E1E" alt="">Figma</span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/git/F05032" alt="" loading="lazy" decoding="async" />
+                Git
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" loading="lazy" decoding="async" />
+                GitHub
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/visualstudiocode.svg" alt=""
+                  loading="lazy" decoding="async" />
+                VS Code
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/postman/FF6C37" alt="" loading="lazy" decoding="async" />
+                Postman
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/docker/2496ED" alt="" loading="lazy" decoding="async" />
+                Docker
+              </span>
+              <span class="skill-chip">
+                <img src="https://cdn.simpleicons.org/figma/F24E1E" alt="" loading="lazy" decoding="async" />
+                Figma
+              </span>
             </div>
 
             <p class="skill-description">Development Workflow</p>
           </div>
-
         </div>
 
-        <!-- ADDITIONAL SKILLS -->
         <div class="extra-skills">
-          <h3>ADDITIONAL LANGUAGES, LIBRARIES & INFRASTRUCTURE</h3>
+          <h3>ADDITIONAL LANGUAGES, LIBRARIES &amp; INFRASTRUCTURE</h3>
 
           <div class="extra-skill-list">
-            <span class="skill-chip"><img src="https://cdn.simpleicons.org/openjdk/ED8B00" alt="">Java</span>
-            <span class="skill-chip"><img src="https://cdn.simpleicons.org/r/276DC3" alt="">R</span>
-            <span class="skill-chip"><img src="https://cdn.simpleicons.org/python/3776AB" alt="">Python</span>
-            <span class="skill-chip"><img src="https://cdn.simpleicons.org/pandas/150458" alt="">Pandas</span>
-            <span class="skill-chip"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt="">TensorFlow</span>
-            <span class="skill-chip"><img src="https://cdn.simpleicons.org/numpy/013243" alt="">NumPy</span>
-            <span class="skill-chip"><img src="https://cdn.simpleicons.org/matplotlib/11557C" alt="">Matplotlib</span>
-            <span class="skill-chip"><img src="https://cdn.simpleicons.org/tableau/E97627" alt="">Tableau</span>
+            <span class="skill-chip">
+              <img src="https://cdn.simpleicons.org/openjdk/ED8B00" alt="" loading="lazy" decoding="async" />
+              Java
+            </span>
+            <span class="skill-chip">
+              <img src="https://cdn.simpleicons.org/r/276DC3" alt="" loading="lazy" decoding="async" />
+              R
+            </span>
+            <span class="skill-chip">
+              <img src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy" decoding="async" />
+              Python
+            </span>
+            <span class="skill-chip">
+              <img src="https://cdn.simpleicons.org/pandas/150458" alt="" loading="lazy" decoding="async" />
+              Pandas
+            </span>
+            <span class="skill-chip">
+              <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" alt="" loading="lazy" decoding="async" />
+              TensorFlow
+            </span>
+            <span class="skill-chip">
+              <img src="https://cdn.simpleicons.org/numpy/013243" alt="" loading="lazy" decoding="async" />
+              NumPy
+            </span>
+            <span class="skill-chip">
+              <img src="https://cdn.simpleicons.org/matplotlib/11557C" alt="" loading="lazy" decoding="async" />
+              Matplotlib
+            </span>
+            <span class="skill-chip">
+              <img src="https://cdn.simpleicons.org/tableau/E97627" alt="" loading="lazy" decoding="async" />
+              Tableau
+            </span>
           </div>
         </div>
       </div>
     </section>
 
-
     <!-- EXPERIENCE SECTION -->
-
     <section id="experience" class="content-section">
       <div class="section-body">
-
         <div class="section-heading">
           <span class="section-subtitle">MY JOURNEY</span>
-          <h2>Professional <span>Experience</span></h2><br><br>
+          <h2>Professional <span>Experience</span></h2>
+          <br /><br />
           <p>
-            My professional journey, practical experience,
-            and continuous learning in software development.
+            My professional journey, practical experience, and continuous
+            learning in software development.
           </p>
         </div>
 
         <div class="experience-container">
-
           <div class="experience-card">
-
             <div class="experience-top">
-              <div class="experience-icon">
-                &lt;/&gt;
-              </div>
+              <div class="experience-icon">&lt;/&gt;</div>
 
               <div class="experience-status">
                 <span class="status-dot"></span>
@@ -316,22 +451,19 @@
             </div>
 
             <div class="experience-details">
-
               <h3>Software Development Intern</h3>
-
               <h4>Dynamic Technosoft Pvt. Ltd. — Birgunj, Nepal</h4>
 
-              <p class="experience-description"><span>Overview</span><br>
-                Currently working as a Full-Stack Development
-                Intern, developing practical web applications
-                using ASP.NET Core and React.js. Gaining hands-on
-                experience in backend development, database
-                management, API integration, and responsive
-                frontend development.
+              <p class="experience-description">
+                <span>Overview</span><br />
+                Currently working as a Full-Stack Development Intern,
+                developing practical web applications using ASP.NET Core and
+                React.js. Gaining hands-on experience in backend development,
+                database management, API integration, and responsive frontend
+                development.
               </p>
 
               <h5>Key Responsibilities</h5>
-
               <ul class="experience-list">
                 <li>Developing RESTful APIs using ASP.NET Core and C#.</li>
                 <li>Building responsive user interfaces using React.js.</li>
@@ -343,7 +475,6 @@
               </ul>
 
               <h5>Technologies Used</h5>
-
               <div class="experience-tech">
                 <span>C#</span>
                 <span>ASP.NET Core</span>
@@ -355,14 +486,11 @@
                 <span>CSS</span>
                 <span>Git</span>
               </div>
-
             </div>
           </div>
-
         </div>
       </div>
     </section>
-
 
     <!-- PROJECTS SECTION -->
     <section class="content-section" id="projects">
@@ -377,74 +505,71 @@
           knowledge to solve real-world problems.
         </p>
 
-        <!-- Add your project cards here -->
         <div class="project-card">
-
-          <!-- Left side: Project image -->
           <div class="project-image">
-            <img src="assets/ditERP.png" alt="College Role Based ERP project dashboard" />
+            <img src="assets/ditERP.png" alt="College Role Based ERP project dashboard" loading="lazy"
+              decoding="async" />
 
             <p class="project-caption">
               College management and role-based operations dashboard
             </p>
-            <a class="view" href="https://github.com/singhraj2004610-cmd/Dit-ERP" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a class="view" href="https://github.com/singhraj2004610-cmd/Dit-ERP" target="_blank"
+              rel="noopener noreferrer">
+              View on GitHub
+            </a>
           </div>
 
-          <!-- Right side: Project details -->
           <div class="project-info">
             <h4>College Role Based ERP</h4>
-
             <p>
-              A College Role Based ERP System built with ASP.NET Core,
-              React.js, and SQL Server. It includes features for student
-              management, faculty management, and administrative tasks.
+              A College Role Based ERP System built with ASP.NET Core, React.js,
+              and SQL Server. It includes features for student management,
+              faculty management, and administrative tasks.
             </p>
           </div>
         </div>
-        <div class="project-card">
 
-          <!-- Left side: Project image -->
+        <div class="project-card">
           <div class="project-image">
-            <img src="assets/jobtracker.png" alt="Job Tracker project dashboard" />
+            <img src="assets/jobtracker.png" alt="Job Tracker project dashboard" loading="lazy" decoding="async" />
 
             <p class="project-caption">
               Job tracking and management dashboard
             </p>
-            <a class="view" href="https://github.com/singhraj2004610-cmd/JobTracker" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a class="view" href="https://github.com/singhraj2004610-cmd/JobTracker" target="_blank"
+              rel="noopener noreferrer">
+              View on GitHub
+            </a>
           </div>
 
-          <!-- Right side: Project details -->
           <div class="project-info">
             <h4>Job Tracker</h4>
-
             <p>
-              A Job Tracker System built with ASP.NET Core,
-              React.js, and SQL Server. It includes features for job
-              tracking, application management, and reporting.
-              management, faculty management, and administrative tasks.
+              A Job Tracker System built with ASP.NET Core, React.js, and SQL
+              Server. It includes features for job tracking, application
+              management, and reporting.
             </p>
           </div>
         </div>
-        <div class="project-card">
 
-          <!-- Left side: Project image -->
+        <div class="project-card">
           <div class="project-image">
-            <img src="assets/tripplanner.png" alt="Trip Planner project dashboard" />
+            <img src="assets/tripplanner.png" alt="Trip Planner project dashboard" loading="lazy" decoding="async" />
 
             <p class="project-caption">
               Trip planning and management dashboard
             </p>
-            <a class="view" href="https://github.com/singhraj2004610-cmd/AI_Trip_Planner" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a class="view" href="https://github.com/singhraj2004610-cmd/AI_Trip_Planner" target="_blank"
+              rel="noopener noreferrer">
+              View on GitHub
+            </a>
           </div>
 
-          <!-- Right side: Project details -->
           <div class="project-info">
             <h4>Trip Planner</h4>
-
             <p>
-              A College Role Based ERP System built with ASP.NET Core,
-              React.js, and SQL Server. It includes features for student
-              management, faculty management, and administrative tasks.
+              An AI Trip Planner that helps users plan trips and organize travel
+              details.
             </p>
           </div>
         </div>
@@ -470,7 +595,6 @@
           <a href="https://github.com/singhraj2004610-cmd" class="social-card" target="_blank"
             rel="noopener noreferrer">
             <div class="social-icon">
-              <!-- Your existing GitHub SVG -->
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path
                   d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.68-3.76-1.31-3.76-1.31-.5-1.3-1.23-1.65-1.23-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.2 3.23.92.1-.72.39-1.2.7-1.48-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.24-5.1 5.51.4.35.75 1.03.75 2.08v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" />
@@ -519,10 +643,15 @@
       </div>
     </section>
 
+    <!-- FOOTER -->
     <footer class="site-footer">
       <div class="header-inner">
-        <a class="brand" href="#home" aria-label="Rajababu Patel home">Rajababu<span>.</span></a>
+        <a class="brand" href="#home" aria-label="Rajababu Patel home">
+          Rajababu<span>.</span>
+        </a>
+
         <p>© 2026 Rajababu Patel. All Rights Reserved.</p>
+
         <ul class="social-links" aria-label="Social links">
           <li>
             <a href="https://github.com/singhraj2004610-cmd" aria-label="GitHub profile">
@@ -532,6 +661,7 @@
               </svg>
             </a>
           </li>
+
           <li>
             <a href="https://www.linkedin.com/in/rajababupatel/" aria-label="LinkedIn profile">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -540,6 +670,7 @@
               </svg>
             </a>
           </li>
+
           <li>
             <a href="mailto:singhraj2004610@example.com" aria-label="Email Rajababu">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -552,127 +683,112 @@
       </div>
     </footer>
 
-    <button id="scrollTopBtn" class="floating-btn" aria-label="Scroll to top">
+    <button id="scrollTopBtn" class="floating-btn" type="button" aria-label="Scroll to top">
       ↑
     </button>
-
-
   </main>
+
   <script>
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
     const scrollTopBtn = document.getElementById("scrollTopBtn");
 
-    window.addEventListener("scroll", () => {
-      // Show button after scrolling down 300px
-      if (window.scrollY > 300) {
-        scrollTopBtn.classList.add("show");
-      } else {
-        scrollTopBtn.classList.remove("show");
-      }
-    });
+    if (scrollTopBtn) {
+      let scrollUpdatePending = false;
 
-    scrollTopBtn.addEventListener("click", () => {
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth"
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (scrollUpdatePending) return;
+
+          scrollUpdatePending = true;
+          window.requestAnimationFrame(() => {
+            scrollTopBtn.classList.toggle("show", window.scrollY > 300);
+            scrollUpdatePending = false;
+          });
+        },
+        { passive: true }
+      );
+
+      scrollTopBtn.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: reduceMotion ? "auto" : "smooth"
+        });
       });
-    });
-  </script>
-
-  <script>
-    if ("scrollRestoration" in history) {
-      history.scrollRestoration = "manual";
     }
 
-    window.addEventListener("load", () => {
-      if (!window.location.hash) {
-        window.scrollTo(0, 0);
-      }
-    });
     const navLinks = document.querySelectorAll(".primary-nav a");
+    const sections = document.querySelectorAll(
+      ".home, #about, #skills, #experience, #projects, #contact"
+    );
 
-    const sections = [
-      document.querySelector(".home"),
-      document.querySelector("#about"),
-      document.querySelector("#skills"),
-      document.querySelector("#experience"),
-      document.querySelector("#projects"),
-      document.querySelector("#contact"),
-    ];
+    if ("IntersectionObserver" in window && navLinks.length && sections.length) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const currentId = entry.target.classList.contains("home")
-              ? "home"
-              : entry.target.id;
+            const currentId = entry.target.id || "home";
 
             navLinks.forEach((link) => {
               link.classList.toggle(
                 "active",
-                link.getAttribute("href") === `#${currentId}`,
+                link.getAttribute("href") === `#${currentId}`
               );
             });
-          }
-        });
-      },
-      {
-        rootMargin: "-30% 0px -60% 0px",
-        threshold: 0,
-      },
-    );
+          });
+        },
+        {
+          rootMargin: "-30% 0px -60% 0px",
+          threshold: 0
+        }
+      );
 
-    sections.forEach((section) => {
-      if (section) observer.observe(section);
-    });
-  </script>
+      sections.forEach((section) => observer.observe(section));
+    }
 
-  <script>
+    const typewriterEl = document.getElementById("typewriter");
     const texts = [
       "Full-Stack Software Developer",
       "ASP.NET Core & React.js Developer"
     ];
 
-    const typewriterEl = document.getElementById("typewriter");
-    let textIndex = 0;
-    let charIndex = 0;
-    let isDeleting = false;
+    if (typewriterEl && !reduceMotion) {
+      let textIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
 
-    function typeEffect() {
-      const currentText = texts[textIndex];
+      function typeEffect() {
+        const currentText = texts[textIndex];
 
-      if (isDeleting) {
-        // Remove one letter at a time
-        typewriterEl.textContent = currentText.substring(0, charIndex - 1);
-        charIndex--;
-      } else {
-        // Add one letter at a time
-        typewriterEl.textContent = currentText.substring(0, charIndex + 1);
-        charIndex++;
+        if (isDeleting) {
+          charIndex -= 1;
+          typewriterEl.textContent = currentText.substring(0, charIndex);
+        } else {
+          charIndex += 1;
+          typewriterEl.textContent = currentText.substring(0, charIndex);
+        }
+
+        let delay = isDeleting ? 50 : 100;
+
+        if (!isDeleting && charIndex === currentText.length) {
+          isDeleting = true;
+          delay = 1800;
+        } else if (isDeleting && charIndex === 0) {
+          isDeleting = false;
+          textIndex = (textIndex + 1) % texts.length;
+          delay = 400;
+        }
+
+        window.setTimeout(typeEffect, delay);
       }
 
-      // Typing and deleting speeds (in milliseconds)
-      let speed = isDeleting ? 50 : 100;
-
-      if (!isDeleting && charIndex === currentText.length) {
-        // Pause at the end of a completed line
-        speed = 1800;
-        isDeleting = true;
-      } else if (isDeleting && charIndex === 0) {
-        // Switch to the next line once fully deleted
-        isDeleting = false;
-        textIndex = (textIndex + 1) % texts.length;
-        speed = 400;
-      }
-
-      setTimeout(typeEffect, speed);
+      typeEffect();
     }
-
-    // Start the animation
-    typeEffect();
   </script>
-
-
 </body>
 
 </html>
